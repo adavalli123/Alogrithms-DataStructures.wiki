@@ -1,9 +1,9 @@
 //BinarySearch & Sort
 
-class BinarySearch {
-    func sortedArray(sort: [Int]) -> [Int] {
-        return sort.sort({$0 < $1})
-    }
+`class BinarySearch {`
+    `func sortedArray(sort: [Int]) -> [Int] {`
+        `return sort.sort({ < })`
+    `}`
     
     func binarySearch(array: [Int], givenNumber: Int) {
         let mid = array[array.count/2]
