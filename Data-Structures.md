@@ -1,6 +1,5 @@
-//: Playground - noun: a place where people can play
-
 //BinarySearch & Sort
+
 class BinarySearch {
     func sortedArray(sort: [Int]) -> [Int] {
         return sort.sort({$0 < $1})
@@ -35,4 +34,3 @@ binarySearch.binarySearch(sortedArray, givenNumber: 9)
 
 
 
-``
